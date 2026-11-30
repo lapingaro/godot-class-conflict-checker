@@ -35,7 +35,7 @@ integration, without modifying any source files.
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/godot-class-conflict-checker.git
+git clone https://github.com/lapingaro/godot-class-conflict-checker
 
 cd godot-class-conflict-checker
 
